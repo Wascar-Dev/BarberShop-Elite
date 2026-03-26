@@ -1,0 +1,272 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: black;
+    color: white;
+}
+
+/* NAV */
+header {
+    background: #111;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* BOTON */
+.btn {
+    padding: 10px 20px;
+    background: red;
+    border: none;
+    cursor: pointer;
+}
+
+/* SECCIONES */
+section {
+    padding: 60px;
+    text-align: center;
+}
+
+/* SERVICIOS */
+.services {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #111;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    transition: 0.4s;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+/* efecto glow */
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 0 20px red;
+}
+
+/* línea animada abajo */
+.card::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: red;
+    transition: 0.4s;
+}
+
+.card:hover::after {
+    width: 100%;
+}
+
+/* GALERIA */
+.gallery img {
+    width: 200px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* FORM */
+form input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+}
+
+/* MAPA */
+iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px) {
+    .services {
+        flex-direction: column;
+    }
+}
+
+/* HERO BANNER */
+/* HERO BANNER */
+.hero {
+    height: 100vh;
+    background: url("https://images.unsplash.com/photo-1622286342621-4bd786c2447c") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 60px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* BOTONES PRO */
+.btn {
+    padding: 12px 30px;
+    background: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+    margin: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+/* HOVER 🔥 */
+.btn:hover {
+    background: white;
+    color: black;
+    transform: scale(1.1);
+    box-shadow: 0 0 20px red;
+}
+
+/* BOTON SECUNDARIO */
+.secondary {
+    background: transparent;
+    border: 2px solid white;
+}
+
+.secondary:hover {
+    background: red;
+    color: white;
+    box-shadow: 0 0 20px white;
+}
+
+nav a {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* línea animada */
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background: red;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: red;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+.gallery-scroll {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    padding: 20px;
+    scroll-behavior: smooth;
+}
+
+/* quitar barra fea */
+.gallery-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.gallery-scroll img {
+    min-width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+/* hover estilo IG */
+.gallery-scroll img:hover {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
+
+/* CONTENEDOR SERVICIOS */
+.services-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+/* lista */
+.services-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.services-img {
+    width: 220px;
+    height: 220px;
+}
+
+.services-img img {
+    width: 100%;
+    height: 325px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 0 20px red;
+}
+
+iframe {
+
+    border-radius: 15px;
+    box-shadow: 0 0 20px red;
+
+
+
+}

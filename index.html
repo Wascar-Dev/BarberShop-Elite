@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbería Elite</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- AOS animaciones -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <h2>💈 Barbería Elite</h2>
+        <nav>
+            <a href="#home">Inicio</a>
+            <a href="#services">Servicios</a>
+            <a href="#about">Nosotros</a>
+            <a href="#gallery">Galería</a>
+            <a href="#booking">Reservas</a>
+            <a href="#location">Ubicación</a>
+            <a href="#contact">Contacto</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <h1 data-aos="fade-up">Barber Shop</h1>
+            <p data-aos="fade-up">Estilo, flow y elegancia 💈🔥</p>
+
+            <div class="hero-buttons">
+                <a href="#booking"><button class="btn">Reservar Ahora</button></a>
+                <a href="#services"><button class="btn secondary">Ver Servicios</button></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <!-- SERVICIOS -->
+    <section id="services" data-aos="fade-up">
+
+        <h2>Servicios</h2>
+
+        <div class="services-container">
+
+            <!-- SERVICIOS -->
+            <div class="services-list">
+                <div class="card">Corte Fade - $10</div>
+                <div class="card">Barba - $5</div>
+                <div class="card">Diseño - $7</div>
+                <div class="card">Premium - $15</div>
+            </div>
+
+            <!-- GIF -->
+            <div class="services-img">
+                <img src="https://media.giphy.com/media/ns2nUIuTMAZG45Hk4W/giphy.gif" alt="services">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE NOSOTROS -->
+    <section id="about" data-aos="fade-up">
+        <h2>Sobre Nosotros</h2>
+        <p>
+            En Barbería Elite ofrecemos más que cortes: brindamos estilo, confianza y actitud.
+            Nuestro equipo está capacitado en las últimas tendencias y técnicas modernas.
+            Nos enfocamos en cada detalle para que salgas con el mejor look posible.
+            Ambiente premium, atención personalizada y resultados de alto nivel.
+        </p>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="gallery" data-aos="fade-up">
+        <h2>Galería</h2>
+
+        <div class="gallery-scroll">
+            <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033">
+            <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70">
+            <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a">
+            <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486">
+            <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
+        </div>
+
+    </section>
+
+    <!-- RESERVAS -->
+    <section id="booking" data-aos="fade-up">
+        <h2>Reservar Cita</h2>
+        <form id="formReserva">
+            <input type="text" id="nombre" placeholder="Nombre" required>
+            <input type="date" id="fecha" required>
+            <input type="time" id="hora" required>
+            <button class="btn">Reservar</button>
+        </form>
+        <p id="mensaje"></p>
+    </section>
+
+    <!-- UBICACION -->
+    <section id="location" data-aos="fade-up">
+        <h2>Ubicación</h2>
+        <iframe src="https://www.google.com/maps?q=Sabaneta,Santiago+Rodriguez,Republica+Dominicana&output=embed"
+            width="100%" height="300" style="border:0;">
+        </iframe>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contact" data-aos="fade-up">
+        <h2>Contacto</h2>
+        <p>WhatsApp: 849-351-1443</p>
+        <a href="https://wa.me/18493511443" target="_blank">
+            <button class="btn">Reservar por WhatsApp</button>
+        </a>
+    </section>
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+
+    <script>
+        const form = document.getElementById("formReserva");
+
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const nombre = document.getElementById("nombre").value;
+            const fecha = document.getElementById("fecha").value;
+            const hora = document.getElementById("hora").value;
+
+            const mensaje = `Hola, soy ${nombre}. Quiero agendar una cita el ${fecha} a las ${hora}`;
+
+            const numero = "18493511443"; // tu numero
+            const url = `https://wa.me/${numero}?text=${encodeURIComponent(mensaje)}`;
+
+            window.open(url, "_blank");
+        });
+    </script>
+
+
+
+    <footer>
+        <p>© 2026 Barbería Elite</p>
+    </footer>
+
+
+
+
+
+</body>
+
+</html>
