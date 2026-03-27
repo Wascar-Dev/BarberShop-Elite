@@ -270,3 +270,78 @@ iframe {
 
 
 }
+
+/* 📱 RESPONSIVE GENERAL */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    /* HERO */
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* SERVICIOS */
+    .services-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .services-img img {
+        width: 90%;
+        margin-top: 20px;
+    }
+
+    /* GALERÍA */
+    .gallery-scroll {
+        display: flex;
+        overflow-x: auto;
+        gap: 10px;
+    }
+
+    .gallery-scroll img {
+        width: 200px;
+        flex-shrink: 0;
+    }
+
+    /* FORM */
+    form {
+        width: 90%;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    /* MAPA */
+    iframe {
+        width: 100%;
+        height: 250px;
+    }
+}
+
+.services-container {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+}
